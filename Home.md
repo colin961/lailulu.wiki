@@ -2,7 +2,7 @@
 	<div style="text-align:center;">
 		<span><strong><span style="font-size:50px;">来撸撸/</span><span style="color:#E53333;font-size:32px;">lailulu.com</span></strong></span> 
 	</div>
-<span style="font-size:24px;"><strong>域名会经常更换，请牢记发布页地址【lailulu.com】并收藏哦！！！</strong></span>
+<span style="font-size:24px;"><strong>域名会经常更换，请牢记永久地址【lailulu.com】并收藏！！！</strong></span>
 </h2>
 <p>
 	<span style="font-size:16px;"><strong>来撸撸线路一</strong><strong>【</strong></span><span style="font-size:16px;"><a href="http://www.lailulu.xyz" target="_blank"><strong>点我进入</strong></a></span><span style="font-size:16px;"><strong>】</strong></span> 
